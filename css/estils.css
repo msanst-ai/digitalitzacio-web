@@ -1,0 +1,90 @@
+/* === VARIABLES === */
+:root {
+    --primari: #2c3e50;
+    --secundari: #3498db;
+    --gris: #ccc;
+    --fons: #f4f4f4;
+}
+
+/* === BASE === */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: var(--fons);
+}
+
+/* === UTILITATS === */
+.contenidor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.bg-primari {
+    background-color: var(--primari);
+    color: #fff;
+    padding: 1rem 0;
+}
+
+/* === CAPÇALERA === */
+.titol {
+    font-size: 1.5rem;
+    margin: 0;
+    padding: 0.5rem 0;
+}
+
+.titol span {
+    font-weight: 400;
+    font-size: 0.9rem;
+    display: block;
+    opacity: 0.9;
+}
+
+/* === NAVEGACIÓ === */
+.navegacio-principal {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navegacio-principal a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.navegacio-principal a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navegacio-principal a.actiu {
+    background-color: var(--secundari);
+}
+
+/* === CONTINGUT === */
+main h2 {
+    color: var(--secundari);
+    margin-top: 2rem;
+}
+
+main section {
+    margin-bottom: 2rem;
+}
+
+/* === PEU === */
+footer {
+    border-top: 1px solid var(--gris);
+    margin-top: 4rem;
+    padding: 2rem 0;
+    text-align: center;
+    color: #666;
+}
